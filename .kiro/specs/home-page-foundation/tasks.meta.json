@@ -29,6 +29,18 @@
         "chatSessionId": "sess_fe42b8be-79c8-4b63-ade4-0d208936ba76",
         "timestamp": 1797512143897
       }
+    ],
+    "3. App level: home view": [
+      {
+        "executionId": "7eef3b1c-78cc-44c1-aa72-c0a195530b8b",
+        "chatSessionId": "sess_36eb71c2-c331-41cb-8063-45cc9665a0c7",
+        "timestamp": 1797697548480
+      },
+      {
+        "executionId": "7eef3b1c-78cc-44c1-aa72-c0a195530b8b",
+        "chatSessionId": "sess_36eb71c2-c331-41cb-8063-45cc9665a0c7",
+        "timestamp": 1797697567452
+      }
     ]
   }
 }

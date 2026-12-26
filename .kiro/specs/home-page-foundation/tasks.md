@@ -15,7 +15,7 @@ Run commands from the repo root with the venv active (`.venv\Scripts\Activate.ps
   - `base.html` uses `{% load static %}`, links the CSS, and defines `{% block title %}` and `{% block content %}`
   - _Requirements: 2.1, 3.2_
 
-- [ ] 3. App level: home view
+- [x] 3. App level: home view
   - File: `home_page/views.py`
   - Add `home(request)` returning `render(request, 'home_page/home.html')`
   - Why: views are the page logic, and they belong to the app.

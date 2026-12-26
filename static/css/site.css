@@ -1,0 +1,16 @@
+
+body {
+  padding-top: 70px; /* roughly the navbar height; adjust to fit */
+}
+
+
+
+
+
+
+@media (min-width: 992px) { /*setting distance between links in nav*/
+  .navbar-nav {
+    flex-direction: row;
+    gap: 2rem;
+  }
+}
