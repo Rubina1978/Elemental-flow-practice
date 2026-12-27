@@ -4,7 +4,16 @@ body {
 }
 
 
+.code-type {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
 
+.code-type > div {
+    flex: 1 1 150px; /* equal share of the row, wraps below 200px */
+    text-align: center;
+}
 
 
 

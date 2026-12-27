@@ -9,5 +9,5 @@ def home(request):
 
     return render(request, 'home_page/home.html',
                   {'methods': methods,
-                  'explanation': explanation}
+                   'explanation': explanation }
                   )
