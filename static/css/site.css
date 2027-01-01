@@ -15,6 +15,9 @@ body {
     text-align: center;
 }
 
+.home-intro p {
+  margin-bottom: 0.5rem;
+}
 
 
 @media (min-width: 992px) { /*setting distance between links in nav*/

@@ -21,6 +21,16 @@
         <div class="col-12">
             <h2 class="h3 text-uppercase text-center mb-4 pb-4">Energetic Sessions</h2>
             <div class="code-type pb-sm-0 mb-3">
+            
+            {% if explanation %}
+            <div class="home-intro">
+            {{ explanation.heading }}
+            {{ explanation.body|linebreaks }}
+            </div>
+            {% endif %}
+        </div>
+        <div class=" container"> 
+            <div class="col-12 code-type d-flex justify-content-center">
                 <div>
                     <p class=" h4"><i class="fa-solid fa-dharmachakra me-2"></i>Emotion Code&reg;</p>
                     <p>emotional patterns & past experience</p>
@@ -34,10 +44,17 @@
                     <p>subconscious belief & patterns</p>
                 </div>
             </div>
-            {% if explanation %}
-            {{ explanation.heading }}
-            {{ explanation.body|linebreaks }}
-            {% endif %}
+        </div>
+    </div>
+</section>
+<section>
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-10">
+                {% for method in methods %}
+                    
+                {% endfor%}
+            <div>
         </div>
     </div>
 </section>
